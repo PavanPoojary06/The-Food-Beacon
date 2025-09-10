@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Food Beacon - Udupi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =================================== -->
+    <!-- ===== CUSTOMER PAGE (Default) ===== -->
+    <!-- =================================== -->
+    <div id="customer-page">
+        <header>
+            <h1>The Food Beacon</h1>
+            <p>Your guide to what's open in Udupi, right now.</p>
+            <a href="#" id="goto-admin-link" class="nav-link">Go to Admin Panel &rarr;</a>
+        </header>
+        <main>
+            <input type="text" id="customer-search-bar" placeholder="Search for an eatery...">
+            <div id="customer-loader" class="loader-container">
+                <div class="spinner"></div>
+                <p>Finding Beacons...</p>
+            </div>
+            <div id="customer-eatery-list">
+                <!-- Customer view of eateries will be rendered here -->
+            </div>
+        </main>
+    </div>
+
+    <!-- =================================== -->
+    <!-- ====== ADMIN PANEL (Hidden) ======= -->
+    <!-- =================================== -->
+    <div id="admin-panel" class="hidden">
+        <header>
+            <h1>Admin Panel</h1>
+            <p>Update eatery status and add new locations.</p>
+            <a href="#" id="goto-customer-link" class="nav-link">&larr; Back to Customer View</a>
+        </header>
+        <main>
+            <div id="add-eatery-section">
+                <h2>Add a New Eatery</h2>
+                <form id="add-eatery-form">
+                    <input type="text" id="new-eatery-name" placeholder="Eatery Name" required>
+                    <button type="submit">Add Beacon</button>
+                </form>
+            </div>
+            
+            <input type="text" id="admin-search-bar" placeholder="Search to filter eateries...">
+            
+            <div id="admin-loader" class="loader-container">
+                <div class="spinner"></div>
+                <p>Loading Admin Data...</p>
+            </div>
+            <div id="admin-eatery-list">
+                <!-- Admin view of eateries will be rendered here -->
+            </div>
+        </main>
+    </div>
+    
+    <!-- The script file is loaded at the end of the body -->
+    <script src="script.js" type="module"></script>
+</body>
+</html>
+
